@@ -1,11 +1,9 @@
 # Unraid templates
 
-Templates for Unraid's Community Apps.
+Templates for Unraid's Community Apps, one file per app.
 
-| App | What it is | Template |
-| --- | --- | --- |
-| [Cornmeal](https://github.com/pianocode470/cornmeal) | Self-hosted recipe box and meal planner for home | [`templates/cornmeal.xml`](templates/cornmeal.xml) |
+| App | What it is | Template | Help |
+| --- | --- | --- | --- |
+| [Cornmeal](https://github.com/pianocode470/cornmeal) | Self-hosted recipe box and meal planner for home | [`cornmeal.xml`](templates/cornmeal.xml) | [Open an issue](https://github.com/pianocode470/cornmeal/issues) |
 
-**Need help?** [Open an issue on Cornmeal's page](https://github.com/pianocode470/cornmeal/issues).
-
-`templates/cornmeal.xml` is an unchanged copy of [`deploy/unraid/cornmeal.xml`](https://github.com/pianocode470/cornmeal/blob/main/deploy/unraid/cornmeal.xml) in Cornmeal's own repository. Change it there first, then copy it here.
+Each template is an unchanged copy of the one in the app's own repository (for Cornmeal, [`deploy/unraid/cornmeal.xml`](https://github.com/pianocode470/cornmeal/blob/main/deploy/unraid/cornmeal.xml)). Change it there first, then copy it here.

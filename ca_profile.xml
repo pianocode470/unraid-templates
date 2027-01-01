@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <CommunityApplications>
-  <Profile>Maker of Cornmeal, a free and open source recipe box and meal planner for home. It runs on your own server, and your recipes stay there.</Profile>
+  <Profile>I make free, open source apps for home that run on your own server, so what you put in them stays with you.</Profile>
   <Icon>https://raw.githubusercontent.com/pianocode470/unraid-templates/main/icon.png</Icon>
-  <WebPage>https://github.com/pianocode470/cornmeal</WebPage>
+  <WebPage>https://github.com/pianocode470</WebPage>
   <DonateLink>https://buymeacoffee.com/pianocode</DonateLink>
-  <DonateText>Tip the cook</DonateText>
+  <DonateText>Buy me a coffee</DonateText>
 </CommunityApplications>
